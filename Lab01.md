@@ -1,0 +1,1 @@
+In this assignment I configured a firewall and connected my windows 10 virtual machine to it. One odd problem I ran into was my windows 10 machine managed to get itself stuck in a constant loop of needing to restart and I ended up needing to revert the machine to an older snapshot.
